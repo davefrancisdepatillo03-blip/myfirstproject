@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Man Who Can't Be Moved ❤️</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-family: Arial, sans-serif;
+            color: white;
+
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    rgba(25, 0, 30, 0.55),
+                    rgba(60, 0, 45, 0.75)
+                ),
+                url("romantic-bg.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+
+        /* Romantic moving glow */
+
+        body::before {
+            content: "";
+
+            position: fixed;
+            inset: 0;
+
+            background:
+                radial-gradient(
+                    circle at 50% 50%,
+                    rgba(255, 80, 180, 0.25),
+                    transparent 60%
+                );
+
+            animation: glow 4s infinite alternate;
+
+            pointer-events: none;
+
+            z-index: 0;
+        }
+
+
+        @keyframes glow {
+
+            from {
+                opacity: 0.4;
+            }
+
+            to {
+                opacity: 1;
+            }
+
+        }
+
+
+        /* Music player */
+
+        .music-box {
+
+            position: fixed;
+
+            top: 15px;
+            right: 15px;
+
+            z-index: 100;
+
+            width: 260px;
+
+            padding: 12px;
+
+            border-radius: 20px;
+
+            background:
+                rgba(0, 0, 0, 0.35);
+
+            backdrop-filter:
+                blur(10px);
+
+            border:
+                1px solid
+                rgba(255, 255, 255, 0.25);
+
+            box-shadow:
+                0 0 20px
+                rgba(255, 80, 180, 0.4);
+        }
+
+
+        .music-title {
+
+            font-size: 13px;
+
+            text-align: center;
+
+            margin-bottom: 8px;
+
+            color: white;
+
+            text-shadow:
+                0 0 8px #ff66b7;
+        }
+
+
+        audio {
+
+            width: 100%;
+
+            height: 38px;
+        }
+
+
+        /* Main card */
+
+        .container {
+
+            position: relative;
+
+            z-index: 10;
+
+            text-align: center;
+
+            padding: 40px 30px;
+
+            width: 90%;
+
+            max-width: 550px;
+
+            border-radius: 30px;
+
+            background:
+                rgba(255, 255, 255, 0.12);
+
+            border:
+                1px solid
+                rgba(255, 255, 255, 0.3);
+
+            backdrop-filter:
+                blur(15px);
+
+            -webkit-backdrop-filter:
+                blur(15px);
+
+            box-shadow:
+                0 0 40px
+                rgba(255, 70, 170, 0.45);
+
+            animation:
+                appear 1s ease;
+        }
+
+
+        @keyframes appear {
+
+            from {
+                opacity: 0;
+
+                transform:
+                    scale(0.6)
+                    translateY(50px);
+            }
+
+            to {
+                opacity: 1;
+
+                transform:
+                    scale(1)
+                    translateY(0);
+            }
+
+        }
+
+
+        .hidden {
+            display: none;
+        }
+
+
+        /* Screen transition */
+
+        .screenAnimation {
+
+            animation:
+                screenAnimation
+                0.8s ease;
+        }
+
+
+        @keyframes screenAnimation {
+
+            from {
+
+                opacity: 0;
+
+                transform:
+                    scale(0.7)
+                    translateY(40px)
+                    rotateX(15deg);
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    scale(1)
+                    translateY(0)
+                    rotateX(0);
+            }
+
+        }
+
+
+        /* Headings */
+
+        h1 {
+
+            font-size:
+                clamp(30px, 7vw, 48px);
+
+            margin-bottom: 15px;
+
+            text-shadow:
+                0 0 10px #ff66b7,
+                0 0 30px #ff3399;
+        }
+
+
+        p {
+
+            font-size: 20px;
+
+            line-height: 1.6;
+
+            margin-bottom: 30px;
+        }
+
+
+        /* Buttons */
+
+        button {
+
+            border: none;
+
+            padding:
+                15px 28px;
+
+            margin: 7px;
+
+            border-radius: 50px;
+
+            font-size: 17px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            color: white;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ff4fa3,
+                    #ff176f
+                );
+
+            box-shadow:
+                0 0 15px
+                rgba(255, 50, 150, 0.7);
+
+            transition:
+                transform 0.25s,
+                box-shadow 0.25s;
+        }
+
+
+        button:hover {
+
+            transform:
+                scale(1.08)
+                translateY(-3px);
+
+            box-shadow:
+                0 0 30px
+                rgba(255, 80, 180, 1);
+        }
+
+
+        button:active {
+
+            transform:
+                scale(0.92);
+        }
+
+
+        .secondary {
+
+            background:
+                rgba(255, 255, 255, 0.15);
+
+            border:
+                1px solid
+                rgba(255, 255, 255, 0.3);
+
+            box-shadow: none;
+        }
+
+
+        /* Big heart */
+
+        .big-heart {
+
+            font-size: 80px;
+
+            animation:
+                heartbeat
+                1.3s infinite;
+        }
+
+
+        @keyframes heartbeat {
+
+            0% {
+                transform: scale(1);
+            }
+
+            20% {
+                transform: scale(1.2);
+            }
+
+            40% {
+                transform: scale(1);
+            }
+
+            60% {
+                transform: scale(1.15);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+
+        }
+
+
+        /* Floating hearts */
+
+        .heart {
+
+            position: fixed;
+
+            bottom: -50px;
+
+            pointer-events: none;
+
+            z-index: 3;
+
+            animation:
+                floatHeart
+                5s linear forwards;
+        }
+
+
+        @keyframes floatHeart {
+
+            0% {
+
+                transform:
+                    translateY(0)
+                    scale(0.5)
+                    rotate(0deg);
+
+                opacity: 0;
+            }
+
+            20% {
+                opacity: 1;
+            }
+
+            100% {
+
+                transform:
+                    translateY(-110vh)
+                    scale(1.7)
+                    rotate(25deg);
+
+                opacity: 0;
+            }
+
+        }
+
+
+        /* Sparkles */
+
+        .sparkle {
+
+            position: fixed;
+
+            width: 5px;
+            height: 5px;
+
+            border-radius: 50%;
+
+            background: white;
+
+            pointer-events: none;
+
+            z-index: 2;
+
+            animation:
+                sparkle
+                2s infinite alternate;
+        }
+
+
+        @keyframes sparkle {
+
+            from {
+
+                opacity: 0.1;
+
+                transform:
+                    scale(0.5);
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    scale(2);
+
+                box-shadow:
+                    0 0 15px white;
+            }
+
+        }
+
+
+        /* Final floating words */
+
+        .floating-word {
+
+            position: fixed;
+
+            z-index: 50;
+
+            color: white;
+
+            font-size: 22px;
+
+            font-weight: bold;
+
+            text-align: center;
+
+            white-space: nowrap;
+
+            pointer-events: none;
+
+            text-shadow:
+                0 0 8px #ff69b4,
+                0 0 18px #ff1493,
+                0 0 30px rgba(255, 105, 180, 0.8);
+
+            animation:
+                flyWord
+                5s ease-out forwards;
+        }
+
+
+        @keyframes flyWord {
+
+            0% {
+
+                opacity: 0;
+
+                transform:
+                    translate(0, 0)
+                    scale(0.5);
+            }
+
+            15% {
+
+                opacity: 1;
+
+                transform:
+                    translate(0, -30px)
+                    scale(1);
+            }
+
+            100% {
+
+                opacity: 0;
+
+                transform:
+                    translate(
+                        var(--moveX),
+                        var(--moveY)
+                    )
+                    scale(1.2)
+                    rotate(var(--rotate));
+            }
+
+        }
+
+
+        /* Final message */
+
+        .final-message {
+
+            font-size: 21px;
+
+            animation:
+                messageAppear
+                1.5s ease;
+        }
+
+
+        @keyframes messageAppear {
+
+            from {
+
+                opacity: 0;
+
+                transform:
+                    translateY(30px);
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    translateY(0);
+            }
+
+        }
+
+
+        /* Mobile */
+
+        @media(max-width:600px) {
+
+            .container {
+
+                padding:
+                    30px 20px;
+            }
+
+            h1 {
+
+                font-size: 30px;
+            }
+
+            p {
+
+                font-size: 17px;
+            }
+
+            button {
+
+                width: 90%;
+
+                font-size: 15px;
+            }
+
+            .music-box {
+
+                width: 210px;
+
+                top: 10px;
+
+                right: 10px;
+            }
+
+            .floating-word {
+
+                font-size: 16px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- MUSIC PLAYER -->
+
+    <div class="music-box">
+
+        <div class="music-title">
+            🎵 The Man Who Can't Be Moved ❤️
+        </div>
+
+        <audio controls autoplay>
+            <source src="song.mp3" type="audio/mpeg">
+                </audio>
+
+   
+    </div>
+
+
+
+    <!-- SCREEN 1 -->
+
+    <div
+        class="container screenAnimation"
+        id="screen1"
+    >
+
+        <div class="big-heart">
+            ❤️
+        </div>
+
+        <h1>
+            Hi Chris Anne Vendejo ❤️
+        </h1>
+
+        <p>
+            I made it! Kala ko matagal pa 'to eh 😭...
+            <br><br>
+            EHHEEHHEEHEHEHEHEHE
+        </p>
+
+        <button onclick="openIt()">
+            Open It 💗
+        </button>
+
+    </div>
+
+
+
+    <!-- SCREEN 2 -->
+
+    <div
+        class="container hidden"
+        id="screen2"
+    >
+
+        <div class="big-heart">
+            💕
+        </div>
+
+        <h1>
+            One Question... 🥺
+        </h1>
+
+        <p>
+            Gala tayo? 😌❤️
+        </p>
+
+        <button onclick="answerOne()">
+            YES ❤️
+        </button>
+
+        <button onclick="answerOne()">
+            Sige basta libre ko! 💕
+        </button>
+
+        <button
+            class="secondary"
+            onclick="answerOne()"
+        >
+            Sige, Pag-iisipan Ko 😏
+        </button>
+
+    </div>
+
+
+
+    <!-- SCREEN 3 -->
+
+    <div
+        class="container hidden"
+        id="screen3"
+    >
+
+        <div class="big-heart">
+            💌
+        </div>
+
+        <h1>
+            Another Question...
+        </h1>
+
+        <p>
+            Kailan ka usually free? 👀
+        </p>
+
+        <button onclick="answerTwo()">
+            Weekends ❤️
+        </button>
+
+        <button onclick="answerTwo()">
+            Weekdays 💕
+        </button>
+
+        <button onclick="answerTwo()">
+            Sabihin Ko Na Lang 😭
+        </button>
+
+    </div>
+
+
+
+    <!-- SCREEN 4 -->
+
+    <div
+        class="container hidden"
+        id="screen4"
+    >
+
+        <div class="big-heart">
+            🥺❤️
+        </div>
+
+        <h1>
+            Last Question
+        </h1>
+
+        <p>
+            Gusto mo ba akong makasama? 👀
+        </p>
+
+        <button onclick="finalQuestion()">
+            OO NAMAN! ❤️
+        </button>
+
+        <button onclick="finalQuestion()">
+            Obviously! 💕
+        </button>
+
+        <button onclick="finalQuestion()">
+            Siguro... 🤭
+        </button>
+
+    </div>
+
+
+
+    <!-- FINAL SCREEN -->
+
+    <div
+        class="container hidden"
+        id="screen5"
+    >
+
+        <div class="big-heart">
+            💖
+        </div>
+
+        <h1>
+            Sabi mo yan ha! 😭❤️
+        </h1>
+
+        <p class="final-message">
+
+            Chat mo lang me kung kailan ka free hehe.
+            <br><br>
+
+            Thank you for your time.
+            <br>
+
+            See you soonest. ❤️
+
+        </p>
+
+        <button onclick="celebrate()">
+            Okay, See You Soon! 💕
+        </button>
+
+    </div>
+
+
+
+    <script>
+
+
+        /* =========================
+           SCREEN FUNCTIONS
+        ========================= */
+
+
+        function openIt() {
+
+            changeScreen(
+                "screen1",
+                "screen2"
+            );
+
+            createHearts(35);
+
+            createSparkles(30);
+
+        }
+
+
+        function answerOne() {
+
+            createHearts(40);
+
+            createSparkles(25);
+
+            changeScreen(
+                "screen2",
+                "screen3"
+            );
+
+        }
+
+
+        function answerTwo() {
+
+            createHearts(45);
+
+            createSparkles(30);
+
+            changeScreen(
+                "screen3",
+                "screen4"
+            );
+
+        }
+
+
+        function finalQuestion() {
+
+            createHearts(70);
+
+            createSparkles(40);
+
+            changeScreen(
+                "screen4",
+                "screen5"
+            );
+
+        }
+
+
+
+        /* =========================
+           SCREEN TRANSITION
+        ========================= */
+
+
+        function changeScreen(
+            oldScreen,
+            newScreen
+        ) {
+
+            document
+                .getElementById(oldScreen)
+                .classList.add("hidden");
+
+
+            const newScreenElement =
+                document.getElementById(newScreen);
+
+
+            newScreenElement
+                .classList.remove("hidden");
+
+
+            newScreenElement
+                .classList.remove(
+                    "screenAnimation"
+                );
+
+
+            void newScreenElement.offsetWidth;
+
+
+            newScreenElement
+                .classList.add(
+                    "screenAnimation"
+                );
+
+        }
+
+
+
+        /* =========================
+           HEARTS
+        ========================= */
+
+
+        function createHearts(amount) {
+
+            const heartTypes = [
+                "❤️",
+                "💖",
+                "💕",
+                "💗",
+                "💓",
+                "💞",
+                "💘"
+            ];
+
+
+            for (
+                let i = 0;
+                i < amount;
+                i++
+            ) {
+
+                const heart =
+                    document.createElement(
+                        "div"
+                    );
+
+
+                heart.className =
+                    "heart";
+
+
+                heart.textContent =
+                    heartTypes[
+                        Math.floor(
+                            Math.random()
+                            * heartTypes.length
+                        )
+                    ];
+
+
+                heart.style.left =
+                    Math.random() * 100
+                    + "vw";
+
+
+                heart.style.fontSize =
+                    (
+                        Math.random() * 25
+                        + 15
+                    )
+                    + "px";
+
+
+                heart.style.animationDuration =
+                    (
+                        Math.random() * 3
+                        + 3
+                    )
+                    + "s";
+
+
+                document.body.appendChild(
+                    heart
+                );
+
+
+                setTimeout(
+                    () => heart.remove(),
+                    7000
+                );
+
+            }
+
+        }
+
+
+
+        /* =========================
+           SPARKLES
+        ========================= */
+
+
+        function createSparkles(amount) {
+
+            for (
+                let i = 0;
+                i < amount;
+                i++
+            ) {
+
+                const sparkle =
+                    document.createElement(
+                        "div"
+                    );
+
+
+                sparkle.className =
+                    "sparkle";
+
+
+                sparkle.style.left =
+                    Math.random() * 100
+                    + "vw";
+
+
+                sparkle.style.top =
+                    Math.random() * 100
+                    + "vh";
+
+
+                sparkle.style.animationDelay =
+                    Math.random() * 2
+                    + "s";
+
+
+                document.body.appendChild(
+                    sparkle
+                );
+
+
+                setTimeout(
+                    () => sparkle.remove(),
+                    5000
+                );
+
+            }
+
+        }
+
+
+
+        /* =========================
+           FINAL FLYING WORDS
+        ========================= */
+
+
+        function createFloatingWords() {
+
+            const words = [
+
+                "huwag na masungit ha ❤️",
+
+                "hoping na makilala pa kita 💕"
+
+            ];
+
+
+            for (
+                let i = 0;
+                i < 18;
+                i++
+            ) {
+
+                const word =
+                    document.createElement(
+                        "div"
+                    );
+
+
+                word.className =
+                    "floating-word";
+
+
+                word.textContent =
+                    words[
+                        Math.floor(
+                            Math.random()
+                            * words.length
+                        )
+                    ];
+
+
+                word.style.left =
+                    Math.random() * 80
+                    + 10
+                    + "vw";
+
+
+                word.style.top =
+                    Math.random() * 70
+                    + 15
+                    + "vh";
+
+
+                word.style.setProperty(
+                    "--moveX",
+                    (
+                        Math.random() * 500
+                        - 250
+                    ) + "px"
+                );
+
+
+                word.style.setProperty(
+                    "--moveY",
+                    (
+                        Math.random() * -500
+                        - 100
+                    ) + "px"
+                );
+
+
+                word.style.setProperty(
+                    "--rotate",
+                    (
+                        Math.random() * 40
+                        - 20
+                    ) + "deg"
+                );
+
+
+                word.style.animationDelay =
+                    Math.random() * 2
+                    + "s";
+
+
+                document.body.appendChild(
+                    word
+                );
+
+
+                setTimeout(
+                    () => word.remove(),
+                    7500
+                );
+
+            }
+
+        }
+
+
+
+        /* =========================
+           FINAL CELEBRATION
+        ========================= */
+
+
+        function celebrate() {
+
+            createHearts(120);
+
+            createSparkles(70);
+
+            createFloatingWords();
+
+        }
+
+
+
+        /* =========================
+           BACKGROUND HEARTS
+        ========================= */
+
+
+        setInterval(
+            () => createHearts(2),
+            1500
+        );
+
+
+        createSparkles(20);
+
+
+    </script>
+    <script>
+  document.addEventListener('click', function() {
+    var audio = document.querySelector('audio');
+    audio.play();
+  }, { once: true });
+</script>
+
+
+</body>
+
+</html>
